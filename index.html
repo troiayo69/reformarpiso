@@ -41,7 +41,18 @@
       background: rgba(250, 248, 245, 0.95);
       border-bottom: 1px solid var(--line);
     }
-    .logo-img { height: 64px; width: auto; mix-blend-mode: multiply; }
+    .logo-img {
+      height: 64px;
+      width: auto;
+      mix-blend-mode: multiply;
+      cursor: zoom-in;
+      position: relative;
+      transform-origin: left center;
+      transition: transform 0.3s ease;
+    }
+    .logo-img:hover {
+      transform: scale(2.6);
+    }
     nav a {
       margin-left: 24px;
       font-size: 15px;
